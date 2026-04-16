@@ -1,0 +1,8 @@
+# Ignore everything
+*
+
+# Allow directories (so Git can traverse them)
+!*/
+
+# Allow Markdown files
+!*.md
